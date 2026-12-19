@@ -1,6 +1,6 @@
 ### Hi, Mut3umi Here👋
 
-Linux Bazzite Using
+Bazzite Linux Using  
 本质废物，爱蹬AI
 
 ---
